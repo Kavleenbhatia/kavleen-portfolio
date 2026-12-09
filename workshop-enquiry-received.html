@@ -404,6 +404,14 @@
       .contact { padding: 3.5rem 1.5rem; }
       footer { flex-direction: column; text-align: center; gap: 1.25rem; }
     }
+    /* Keep the top menu on one line on tablets and small laptops */
+    .nav-logo, .nav-links a { white-space: nowrap; }
+    @media (min-width: 761px) and (max-width: 1150px) {
+      nav { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .nav-links { gap: 1.1rem; }
+      .nav-links a { font-size: 0.7rem; letter-spacing: 0.04em; }
+      .nav-cta { padding: 0.5rem 0.9rem; }
+    }
   </style>
 <style>
 .sch-hero{padding-top:72px;padding-bottom:48px}
@@ -442,11 +450,11 @@
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="navLinks">
-      <li><a href="/schools">For Schools</a></li>
-      <li><a href="/#method">The IMPACTS Method</a></li>
+      <li><a href="/work-with-me">Work with me</a></li>
+      <li><a href="/#method">The IMPACTS Framework</a></li>
       <li><a href="/#podcast">Podcast</a></li>
       <li><a href="/writing">Articles</a></li>
-      <li><a href="/schools#enquire" class="nav-cta">Request a Brief</a></li>
+      <li><a href="mailto:kavleen2007@gmail.com?subject=Website%20enquiry" class="nav-cta">Send an Enquiry</a></li>
     </ul>
   </nav>
 <main id="top">
