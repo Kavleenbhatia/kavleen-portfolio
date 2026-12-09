@@ -680,6 +680,14 @@
     .value-list li { font-size: 0.98rem; color: var(--text-mid); line-height: 1.75; padding: 0 0 1.1rem; margin: 0 0 1.1rem; border-bottom: 1px solid var(--border-soft); }
     .value-list li:last-child { border-bottom: 0; margin-bottom: 0; }
     .value-list li b { display: block; color: var(--text); font-weight: 700; margin-bottom: 0.2rem; }
+    /* Keep the top menu on one line on tablets and small laptops */
+    .nav-logo, .nav-links a { white-space: nowrap; }
+    @media (min-width: 761px) and (max-width: 1150px) {
+      nav { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .nav-links { gap: 1.1rem; }
+      .nav-links a { font-size: 0.7rem; letter-spacing: 0.04em; }
+      .nav-cta { padding: 0.5rem 0.9rem; }
+    }
   </style>
 <link rel="stylesheet" type="text/css" media="all" href="https://assets.mailerlite.com/css/universal.css"><script src="https://assets.mailerlite.com/jsonp/2482430/forms/192223844201662343?callback=ml.fn.renderEmbeddedForm" async="true"></script><script src="https://assets.mailerlite.com/jsonp/2482430/forms?callback=ml.fn.renderPopupsAndPromotions" async="true"></script></head>
 <body>
